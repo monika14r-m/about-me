@@ -12,7 +12,7 @@
 ---
 
 ### 🔍 About Me
-- 🎓 B.E. CSE student | Microsoft Learn Student Ambassador (Marketing & Promotions Head)
+- 🎓 B.E. CSE student |  
 - 🔐 Cybersecurity enthusiast (OSCP grind + deep into network & cryptography)
 - 🎬 Video Editor for college events, reels & brand work
 - ⚙️ Active in community building, Discord bots, and side tech projects
@@ -48,7 +48,7 @@
 ### 📫 Let’s Connect
 - 💬 Discord: `player__.14`
 - 📧 Email: monikaa14r@email.com
-- 🔗 [LinkedIn](linkedin.com/in/monika-r-/) | [instagram] (monika__.14)
+- 🔗 [LinkedIn](linkedin.com/in/monika-r-/) | 
 
 ---
 
