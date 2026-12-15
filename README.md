@@ -1,42 +1,38 @@
-# Monika R.
+# Monika R. — Engineering Portfolio
 
-**Computer Science Engineer | Cybersecurity | Systems Engineering | Applied Machine Learning**
+A React + Vite portfolio for selected engineering work across cybersecurity, systems engineering, communications, signal processing and applied machine learning.
 
-I’m interested in building practical systems at the intersection of cybersecurity, communications, signal processing, and machine learning. My work focuses on understanding how systems behave, identifying failure modes, and developing tools that are testable, measurable, and useful beyond a demo.
+## Live site
 
-## Areas of interest
+[Open the engineering portfolio](https://monika14r-m.github.io/about-me/)
 
-- Cybersecurity, network security, and system integrity
-- Defence technology and resilient navigation systems
-- Wireless communications and digital signal processing
-- Applied machine learning and neural networks
-- Backend engineering, performance, and reliable software
+## Run locally
 
-## Technical areas
+```bash
+npm install
+npm run dev
+```
 
-- **Languages:** Python, JavaScript, SQL
-- **Backend and systems:** FastAPI, REST APIs, Docker, Git, CI/CD
-- **Security and networking:** Linux, Burp Suite, Wireshark, Nmap
-- **Cloud:** AWS, Azure
-- **Applied ML:** PyTorch, neural networks, model evaluation, signal classification
+Create a production build:
 
-## Current and selected work
+```bash
+npm run build
+npm run preview
+```
 
-| Project | Engineering focus | Current scope |
-|---|---|---|
-| [UNDER2MB](https://github.com/monika14r-m/UNDER2MB) | Backend engineering and file processing | FastAPI-based multi-format compression and document processing |
-| [GNSS-GUARD](https://github.com/monika14r-m/GNSS-GUARD) | Cybersecurity and navigation integrity | Offline NMEA analysis and simulation-first anomaly screening |
-| [WaveDecode](https://github.com/monika14r-m/WaveDecode) | Signal processing and systems | Complex-baseband I/Q analysis and receive-side tooling |
-| [AEGIS-NN](https://github.com/monika14r-m/AEGIS-NN) | Applied machine learning | Research prototype for neural modulation classification |
-| [REDCANDLE](https://github.com/monika14r-m/REDCANDLE) | Frontend engineering and simulation | Browser-based educational paper-trading simulator |
-| [SCOUT-X-EXTENDED](https://github.com/monika14r-m/SCOUT-X-EXTENDED) | UAV systems and telemetry security | Simulation-based telemetry integrity monitoring |
+## Deployment
 
-Project maturity varies. Each repository documents implemented scope, validation status, and known limitations. Prototypes are not presented as production systems, and simulations are not presented as field validation.
+The site is configured for GitHub Pages. Every push to `main` runs the Pages workflow. In repository settings, set **Pages → Build and deployment → Source** to **GitHub Actions** if it is not already selected.
 
-## Engineering principles
+## Implementation
 
-- Reproducible builds and meaningful automated tests
-- Measured performance instead of unsupported claims
-- Clear interfaces, maintainable code, and secure defaults
-- Transparent limitations and evidence-led iteration
-- Useful collaboration through focused issues and pull requests
+- React 19 + Vite
+- Motion for React entrance and layout transitions
+- React Bits-inspired blur-reveal typography and spotlight project cards, implemented locally and adapted to this portfolio
+- Responsive layout, keyboard-accessible links and reduced-motion support
+
+The motion patterns are inspired by [React Bits](https://reactbits.dev/), an open-source collection by David Haz. See the upstream project for component source and licence details.
+
+## Content policy
+
+Project descriptions distinguish prototypes, simulation research and live demos. No personal contact details are published here.
