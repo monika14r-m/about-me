@@ -1,6 +1,16 @@
-# Engineering Projects
+# Monika R.
 
-A collection of software projects spanning file processing, cybersecurity, signal analysis, applied machine learning, and simulation. The focus is practical engineering: clear architecture, reproducible workflows, automated tests, and evidence-backed technical claims.
+**Computer Science Engineer | Cybersecurity | Systems Engineering | Applied Machine Learning**
+
+I’m interested in building practical systems at the intersection of cybersecurity, communications, signal processing, and machine learning. My work focuses on understanding how systems behave, identifying failure modes, and developing tools that are testable, measurable, and useful beyond a demo.
+
+## Areas of interest
+
+- Cybersecurity, network security, and system integrity
+- Defence technology and resilient navigation systems
+- Wireless communications and digital signal processing
+- Applied machine learning and neural networks
+- Backend engineering, performance, and reliable software
 
 ## Technical areas
 
@@ -10,14 +20,14 @@ A collection of software projects spanning file processing, cybersecurity, signa
 - **Cloud:** AWS, Azure
 - **Applied ML:** PyTorch, neural networks, model evaluation, signal classification
 
-## Selected projects
+## Current and selected work
 
 | Project | Engineering focus | Current scope |
 |---|---|---|
 | [UNDER2MB](https://github.com/monika14r-m/UNDER2MB) | Backend engineering and file processing | FastAPI-based multi-format compression and document processing |
 | [GNSS-GUARD](https://github.com/monika14r-m/GNSS-GUARD) | Cybersecurity and navigation integrity | Offline NMEA analysis and simulation-first anomaly screening |
 | [WaveDecode](https://github.com/monika14r-m/WaveDecode) | Signal processing and systems | Complex-baseband I/Q analysis and receive-side tooling |
-| [AEGIS-NN](https://github.com/monika14r-m/AEGIS-NN) | Applied machine learning | Research prototype for robust neural modulation classification |
+| [AEGIS-NN](https://github.com/monika14r-m/AEGIS-NN) | Applied machine learning | Research prototype for neural modulation classification |
 | [REDCANDLE](https://github.com/monika14r-m/REDCANDLE) | Frontend engineering and simulation | Browser-based educational paper-trading simulator |
 | [SCOUT-X-EXTENDED](https://github.com/monika14r-m/SCOUT-X-EXTENDED) | UAV systems and telemetry security | Simulation-based telemetry integrity monitoring |
 
