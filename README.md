@@ -1,8 +1,6 @@
-# Monika R.
+# Engineering Projects
 
-**Computer Science Engineer | Cybersecurity | Systems Engineering | Applied Machine Learning**
-
-I build and evaluate software across file-processing systems, cybersecurity, signal analysis, and applied machine learning. I focus on practical engineering: understandable architecture, reproducible workflows, automated tests, and evidence-backed technical claims.
+A collection of software projects spanning file processing, cybersecurity, signal analysis, applied machine learning, and simulation. The focus is practical engineering: clear architecture, reproducible workflows, automated tests, and evidence-backed technical claims.
 
 ## Technical areas
 
@@ -12,7 +10,7 @@ I build and evaluate software across file-processing systems, cybersecurity, sig
 - **Cloud:** AWS, Azure
 - **Applied ML:** PyTorch, neural networks, model evaluation, signal classification
 
-## Selected engineering work
+## Selected projects
 
 | Project | Engineering focus | Current scope |
 |---|---|---|
@@ -23,7 +21,7 @@ I build and evaluate software across file-processing systems, cybersecurity, sig
 | [REDCANDLE](https://github.com/monika14r-m/REDCANDLE) | Frontend engineering and simulation | Browser-based educational paper-trading simulator |
 | [SCOUT-X-EXTENDED](https://github.com/monika14r-m/SCOUT-X-EXTENDED) | UAV systems and telemetry security | Simulation-based telemetry integrity monitoring |
 
-Project maturity varies. Each repository documents implemented scope, validation status, and known limitations. I do not present prototypes as production systems or simulations as field validation.
+Project maturity varies. Each repository documents implemented scope, validation status, and known limitations. Prototypes are not presented as production systems, and simulations are not presented as field validation.
 
 ## Engineering principles
 
@@ -32,9 +30,3 @@ Project maturity varies. Each repository documents implemented scope, validation
 - Clear interfaces, maintainable code, and secure defaults
 - Transparent limitations and evidence-led iteration
 - Useful collaboration through focused issues and pull requests
-
-## Connect
-
-- [LinkedIn](https://www.linkedin.com/in/monika-r/)
-- [GitHub](https://github.com/monika14r-m)
-- Email: monikaa14@gmail.com
